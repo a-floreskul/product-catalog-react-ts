@@ -1,6 +1,6 @@
 {
-  "homepage": ".",
-  "name": "react-typescript-starter-pack",
+  "homepage": "https://a-floreskul.github.io/product-catalog-react-ts",
+  "name": "product-catalog-react-ts",
   "version": "0.1.0",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.5.2",
